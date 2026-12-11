@@ -1,0 +1,10 @@
+[
+  "tests/test_app.py::test_durable_affectation_return",
+  "tests/test_app.py::test_entry_and_double_submission",
+  "tests/test_app.py::test_good_return_and_inventory_unique",
+  "tests/test_app.py::test_magasin_separate",
+  "tests/test_app.py::test_negative_and_alert",
+  "tests/test_app.py::test_role_and_immutability",
+  "tests/test_app.py::test_simultaneous_exit",
+  "tests/test_app.py::test_web_and_pdf"
+]
